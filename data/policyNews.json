@@ -1,30 +1,77 @@
 {
   "policyNews": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "category": "Policy Update",
       "headline": "US DHS: Proposed rule regarding foreign student visas — update",
-      "description": "Official page updated on 2026-11-30.",
+      "description": "Official page updated on 2026-12-02.",
       "source": "www.dhs.gov",
       "url": "https://www.dhs.gov/news/2025/08/27/trump-administration-proposes-new-rule-end-foreign-student-visa-abuse",
       "gov_sources": []
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-01",
+      "category": "Arrivals Data",
+      "headline": "US: I-94 Arrivals Program — data update",
+      "description": "Official page updated on 2026-12-01.",
+      "source": "www.trade.gov",
+      "url": "https://www.trade.gov/i-94-arrivals-program",
+      "gov_sources": []
+    },
+    {
+      "date": "2026-12-01",
       "category": "Sponsorship",
       "headline": "UK: Register of Licensed Sponsors (Workers) — page update",
-      "description": "Official page updated on 2026-11-27.",
+      "description": "Official page updated on 2026-12-01.",
       "source": "www.gov.uk",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
       "gov_sources": []
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-01",
       "category": "Sponsorship",
       "headline": "Register of licensed sponsors: workers",
       "description": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
       "source": "www.gov.uk",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+      "gov_sources": []
+    },
+    {
+      "date": "2026-12-01",
+      "category": "Policy Update",
+      "headline": "Permanent residency not a guarantee but Canada “needs and wants talent”",
+      "description": "<p>While becoming an international student in Canada will not automatically open up a path to permanent residency, the country is keen to keep an open channel to overseas talent, Canada's immigration minister has said. …",
+      "source": "thepienews.com",
+      "url": "https://thepienews.com/permanent-residency-not-a-guarantee-but-canada-needs-and-wants-talent",
+      "gov_sources": []
+    },
+    {
+      "date": "2026-11-30",
+      "category": "Policy Update",
+      "headline": "UK’s financial threshold rises again for international students",
+      "description": "<p>The amount of money international students will be required to have available to meet UK study visa maintenance requirements has risen today, amid myriad policy barriers already affecting recruitment. …",
+      "source": "thepienews.com",
+      "url": "https://thepienews.com/uk-becomes-less-affordable-for-students",
+      "gov_sources": []
+    },
+    {
+      "date": "2026-11-30",
+      "category": "Post-Study Work",
+      "headline": "Reform UK pledges to scrap Graduate Route “scam” if elected",
+      "description": "<p>Reform UK has pledged to scrap the Graduate Route if it gets into power, saying it would give international students 30 days after finishing their studies to secure a qualifying job. …",
+      "source": "thepienews.com",
+      "url": "https://thepienews.com/reform-uk-pledges-to-scrap-graduate-route-scam-if-elected",
+      "gov_sources": [
+        "https://www.gov.uk/government/publications/graduate-route-evaluation"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "category": "Student Visas",
+      "headline": "Australia adds AUD $1,500 onshore charge for student visa applicants",
+      "description": "<p>The Group of Eight and Universities Australia have condemned a surprise per-person charge that takes the cost of a standard onshore student visa application to $4,000.</p> <p>The post <a …",
+      "source": "thepienews.com",
+      "url": "https://thepienews.com/australia-adds-aud-1500-onshore-charge-for-student-visa-applicants",
       "gov_sources": []
     },
     {
@@ -54,15 +101,6 @@
       "description": "<p>Canada's parliamentary secretary to the minister of foreign affairs urged the sector to keep pressing the federal government for stronger support for international students, research collaboration and the arts and humanities.</p> <p>The post <a …",
       "source": "thepienews.com",
       "url": "https://thepienews.com/push-immigration-minister-to-back-international-students-canadian-mp-urges",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-11-24",
-      "category": "Arrivals Data",
-      "headline": "US: I-94 Arrivals Program — data update",
-      "description": "Official page updated on 2026-11-24.",
-      "source": "www.trade.gov",
-      "url": "https://www.trade.gov/i-94-arrivals-program",
       "gov_sources": []
     },
     {
@@ -248,42 +286,6 @@
       "description": "<p>From slowing student growth and tighter visa settings to the rise of transnational education, Australia's international education sector is entering a new phase. …",
       "source": "thepienews.com",
       "url": "https://thepienews.com/three-signals-shaping-australian-international-education-ahead-of-aiec-2026",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-10-23",
-      "category": "Processing & Grants",
-      "headline": "Enroly: UK CAS issuance falls 24% as visa refusals jump 44%",
-      "description": "<p>International student recruitment at UK universities has taken another hit, with CAS issuance down almost a quarter year-on-year and visa refusals climbing sharply, new Enroly data suggests.</p> <p>The post <a …",
-      "source": "thepienews.com",
-      "url": "https://thepienews.com/enroly-uk-cas-issuance-falls-24-as-visa-refusals-jump-44",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-10-21",
-      "category": "Student Visas",
-      "headline": "One test, five markets: What do Australia’s student visa changes mean for South Asian recruitment?",
-      "description": "<p>After more than a decade working in international student recruitment, I have seen policy changes that have a minor to moderate impact and ones that have a game-changing effect. Some changes mean more paperwork for agents and students. …",
-      "source": "monitor.icef.com",
-      "url": "https://monitor.icef.com/2026/10/one-test-five-markets-what-do-australias-student-visa-changes-mean-for-south-asian-recruitment",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-10-20",
-      "category": "Post-Study Work",
-      "headline": "US: OPT fee proposal exposes divide in Indian applicants",
-      "description": "<p>Proposed OPT fees threaten the appeal of US study for Indian students relying on loans, but advisers report mixed responses among applicants.</p> <p>The post <a href=\"https://thepienews.com/us-opt-fee-proposal-exposes-divide-in-indian-applicants/\">US: OPT …",
-      "source": "thepienews.com",
-      "url": "https://thepienews.com/us-opt-fee-proposal-exposes-divide-in-indian-applicants",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-10-20",
-      "category": "Policy Update",
-      "headline": "70% of visa refusals for UK study visas come from seven countries",
-      "description": "<p>More than 70% of study visa refusals for UK universities are coming from just seven countries – India, Nigeria, Pakistan, Bangladesh, Nepal, Ghana and Sri Lanka. …",
-      "source": "thepienews.com",
-      "url": "https://thepienews.com/70-of-visa-refusals-for-uk-study-visas-come-from-seven-countries",
       "gov_sources": []
     }
   ]
