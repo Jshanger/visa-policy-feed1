@@ -37,6 +37,17 @@
       "gov_sources": []
     },
     {
+      "date": "2026-12-17",
+      "category": "Student Visas",
+      "headline": "Canada and India sign mobility pact as Modi backs branch campuses",
+      "description": "<p>Ottawa plans to test a faster study permit process for students at selected institutions as Canada and India expand joint degrees, research exchanges and vocational training.</p> <p>The post <a …",
+      "source": "thepienews.com",
+      "url": "https://thepienews.com/canada-and-india-sign-mobility-pact-as-modi-backs-branch-campuses",
+      "gov_sources": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "category": "Sponsorship",
       "headline": "UK sector urged to unite as BCA squeeze bites",
@@ -272,17 +283,6 @@
       "source": "monitor.icef.com",
       "url": "https://monitor.icef.com/2026/11/new-international-enrolments-in-us-fell-18-in-2025-26-new-data-says-trend-is-continuing",
       "gov_sources": []
-    },
-    {
-      "date": "2026-11-12",
-      "category": "Student Visas",
-      "headline": "UK student visa applications down 31% as Russell Group warns of volatility",
-      "description": "<p>UK student visa applications fell by 31% in October compared with the same month last year, prompting fresh warnings over continued volatility in the international student market.</p> <p>The post <a …",
-      "source": "thepienews.com",
-      "url": "https://thepienews.com/uk-student-visa-applications-down-31-as-russell-group-warns-of-volatility",
-      "gov_sources": [
-        "https://www.gov.uk/government/statistics/monthly-entry-clearance-visa-applications-october-2026/monthly-entry-clearance-visa-applications-october-2026"
-      ]
     }
   ]
 }
