@@ -173,15 +173,6 @@
     {
       "date": "2026-12-03",
       "category": "Sponsorship",
-      "headline": "Buckinghamshire New University’s student sponsor licence revoked",
-      "description": "The Home Office has revoked Buckinghamshire New University’s licence to sponsor international students.",
-      "source": "www.gov.uk",
-      "url": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-12-03",
-      "category": "Sponsorship",
       "headline": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
       "description": "<p>The UK Home Office has revoked Buckinghamshire New University's license to sponsor international students, citing a failure to meet its minimum course completion requirement. …",
       "source": "thepienews.com",
@@ -283,6 +274,17 @@
       "source": "monitor.icef.com",
       "url": "https://monitor.icef.com/2026/11/new-international-enrolments-in-us-fell-18-in-2025-26-new-data-says-trend-is-continuing",
       "gov_sources": []
+    },
+    {
+      "date": "2026-11-12",
+      "category": "Student Visas",
+      "headline": "UK student visa applications down 31% as Russell Group warns of volatility",
+      "description": "<p>UK student visa applications fell by 31% in October compared with the same month last year, prompting fresh warnings over continued volatility in the international student market.</p> <p>The post <a …",
+      "source": "thepienews.com",
+      "url": "https://thepienews.com/uk-student-visa-applications-down-31-as-russell-group-warns-of-volatility",
+      "gov_sources": [
+        "https://www.gov.uk/government/statistics/monthly-entry-clearance-visa-applications-october-2026/monthly-entry-clearance-visa-applications-october-2026"
+      ]
     }
   ]
 }
