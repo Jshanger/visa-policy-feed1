@@ -1,21 +1,21 @@
 {
   "policyNews": [
     {
+      "date": "2026-12-31",
+      "category": "Policy Update",
+      "headline": "US DHS: Proposed rule regarding foreign student visas — update",
+      "description": "Official page updated on 2026-12-31.",
+      "source": "www.dhs.gov",
+      "url": "https://www.dhs.gov/news/2025/08/27/trump-administration-proposes-new-rule-end-foreign-student-visa-abuse",
+      "gov_sources": []
+    },
+    {
       "date": "2026-12-30",
       "category": "Post-Study Work",
       "headline": "US: The stories that shaped international education in 2026",
       "description": "<p>The Trump administration continued to tighten restrictions on international students this year, finalising a four-year limit on student stays, proposing OPT fees of up to $100,000 and prioritising World Cup visas over F-1 interviews in peak visa season. …",
       "source": "thepienews.com",
       "url": "https://thepienews.com/us-the-stories-that-shaped-international-education-in-2026",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-12-30",
-      "category": "Policy Update",
-      "headline": "US DHS: Proposed rule regarding foreign student visas — update",
-      "description": "Official page updated on 2026-12-30.",
-      "source": "www.dhs.gov",
-      "url": "https://www.dhs.gov/news/2025/08/27/trump-administration-proposes-new-rule-end-foreign-student-visa-abuse",
       "gov_sources": []
     },
     {
