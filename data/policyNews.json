@@ -37,6 +37,24 @@
       "gov_sources": []
     },
     {
+      "date": "2026-12-30",
+      "category": "Student Visas",
+      "headline": "Financial evidence for Student and Child Student visa applicants",
+      "description": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
+      "source": "www.gov.uk",
+      "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
+      "gov_sources": []
+    },
+    {
+      "date": "2026-12-30",
+      "category": "Post-Study Work",
+      "headline": "Australia’s 485 visa just got harder to plan around – here’s what changed",
+      "description": "<p>Three reforms landed within six weeks of each other in late 2026 and quietly closed the informal workarounds graduates relied on. …",
+      "source": "thepienews.com",
+      "url": "https://thepienews.com/australia-485-visa-changes-2026",
+      "gov_sources": []
+    },
+    {
       "date": "2026-12-29",
       "category": "Policy Update",
       "headline": "The year in review: the stories that shaped international education in Australia in 2026",
@@ -265,24 +283,6 @@
       "gov_sources": [
         "https://www.education.gov.au/managed-system-international-education/resources/visa-prioritisation-status"
       ]
-    },
-    {
-      "date": "2026-11-25",
-      "category": "Policy Update",
-      "headline": "Push immigration minister to back international students, Canadian MP urges",
-      "description": "<p>Canada's parliamentary secretary to the minister of foreign affairs urged the sector to keep pressing the federal government for stronger support for international students, research collaboration and the arts and humanities.</p> <p>The post <a …",
-      "source": "thepienews.com",
-      "url": "https://thepienews.com/push-immigration-minister-to-back-international-students-canadian-mp-urges",
-      "gov_sources": []
-    },
-    {
-      "date": "2026-11-16",
-      "category": "Policy Update",
-      "headline": "Tighter compliance not tactic to manage international student numbers, says UK Home Office",
-      "description": "<p>There is no blanket policy to manage the number of international students coming to the UK through visa refusals or tighter compliance policies, the Home Office has insisted.</p> <p>The post <a …",
-      "source": "thepienews.com",
-      "url": "https://thepienews.com/tighter-compliance-not-tactic-to-manage-international-student-numbers-says-uk-home-office",
-      "gov_sources": []
     }
   ]
 }
